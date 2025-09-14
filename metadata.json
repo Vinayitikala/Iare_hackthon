@@ -1,0 +1,10 @@
+
+{
+  "name": "Digital Companion+",
+  "description": "A virtual friend app promoting mental wellness, emotional support, and safe self-expression through personalized avatars, custom voices, and intelligent emotional tools.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "prompt": ""
+}
